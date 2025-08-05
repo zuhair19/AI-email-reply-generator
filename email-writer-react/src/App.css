@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #eef2f3, #8e9eab);
+  min-height: 100vh;
+}
+
+h1 {
+  text-align: center;
+  color: #2e3a59;
+  font-weight: 600;
+}
+
+.MuiContainer-root {
+  background-color: white;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.MuiTextField-root,
+.MuiFormControl-root {
+  background-color: #fafafa;
+  border-radius: 8px;
+}
+
+.MuiTextField-root textarea {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.MuiInputLabel-root {
+  font-weight: 500;
+}
+
+.MuiSelect-select {
+  padding: 12px;
+}
+
+.MuiButton-contained {
+  background: linear-gradient(135deg, #4b79a1, #283e51);
+  color: white;
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.MuiButton-contained:hover {
+  background: linear-gradient(135deg, #283e51, #4b79a1);
+  transform: scale(1.02);
+}
+
+.MuiTypography-h6 {
+  margin-top: 24px;
+  font-weight: 600;
+  color: #34495e;
+}
+
+.MuiButton-outlined {
+  color: #4b79a1;
+  border-color: #4b79a1;
+  font-weight: bold;
+  margin-top: 12px;
+  transition: 0.3s ease;
+}
+
+.MuiButton-outlined:hover {
+  background-color: rgba(75, 121, 161, 0.1);
+  border-color: #283e51;
+  color: #283e51;
+}
+
+.MuiTypography-root {
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .MuiContainer-root {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}
